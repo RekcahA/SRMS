@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="max-w-md mx-auto bg-white p-8 rounded shadow-md mt-10">
+    <h2 class="text-2xl font-bold mb-6 text-center">Create New Position</h2>
+    <form method="POST">
+        <div class="mb-4">
+            <label class="block text-gray-700">Position Title</label>
+            <input type="text" name="title" required class="w-full px-3 py-2 border rounded">
+        </div>
+        <div class="mb-4">
+            <label class="block text-gray-700">Description</label>
+            <textarea name="description" required rows="4" class="w-full px-3 py-2 border rounded"></textarea>
+        </div>
+        <div class="mb-6">
+            <label class="block text-gray-700">Requirements</label>
+            <textarea name="requirements" rows="3" class="w-full px-3 py-2 border rounded"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Create Position</button>
+    </form>
+</div>
+{% endblock %}
